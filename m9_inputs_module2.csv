@@ -1,0 +1,2 @@
+Category,Expected_Return,Risk,Min_Crore,Max_Crore,Evidence
+Corporate lending,0.1505,0.4925,0,,"M2: 1 approvable loans, avg PD 1.6%, ECL rate 0.64%, stressed (PD x2) 99.9% loss 40.0%"
