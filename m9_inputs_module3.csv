@@ -1,0 +1,2 @@
+Category,Expected_Return,Risk,Min_Crore,Max_Crore,Evidence
+Digital banking,3.8135,0.6147,0,40,"M3: fraud model saves ~₹152.5 cr/yr on 18,250,000 txns; threshold 0.273; test PR-AUC 0.110"
